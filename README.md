@@ -41,6 +41,18 @@ git branch -M main && git push -u origin main
 Edit `data/visa-requirements.json` — each nationality entry has `ES`, `GB`, `MX`, `PT` keys.
 Push to GitHub → Vercel redeploys automatically.
 
+## Update the step-by-step guides
+
+Edit `data/guides.json`. Keep official requirements in `bring` and `how`, and student advice in `tips`, which is shown in its own box.
+Change the `checked` date only after you have checked the official links again.
+
+## Update the official rules
+
+`data/rules.json` holds our plain-English summaries. The legal text is loaded once a day from the
+[BOE open-data API](https://www.boe.es/datosabiertos/) (free, no key).
+If a law changes after its `reviewed` date, the page shows a warning. Read the new text, fix the summary,
+then set `reviewed` to the new publication date (YYYYMMDD).
+
 ## Tech stack
 
 Next.js 14 · TypeScript · Tailwind CSS · Lucide React · Static JSON data

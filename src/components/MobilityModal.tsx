@@ -2,11 +2,18 @@
 import { useState, useEffect } from 'react';
 import type { ReactNode } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import {
   X, MapPin, Calendar, Home, Train, Smartphone,
-  FileText, Heart, CreditCard, Mail, Info, CheckCircle, XCircle, ExternalLink
+  FileText, Heart, CreditCard, Mail, Info, CheckCircle, XCircle, ExternalLink, ArrowRight
 } from 'lucide-react';
 import type { MobilityPhase, MobilityTab, PlatformLink } from '@/types';
+
+// Countries with a step-by-step paperwork guide in data/guides.json
+const GUIDE_TEXT: Record<string, string> = {
+  spain: 'Visa, address registration, TIE and transport card, step by step',
+  portugal: 'Residence paperwork for Lisbon (AIMA), step by step',
+};
 
 const ALL_TABS: { key: MobilityTab; label: string; icon: ReactNode }[] = [
   { key: 'accommodation', label: 'Housing',   icon: <Home size={14} /> },
@@ -359,6 +366,14 @@ export default function MobilityModal({ phase, onClose }: { phase: MobilityPhase
 
         {/* Scrollable content */}
         <div className="flex-1 overflow-y-auto p-5" style={{ background: '#f8f9fa' }}>
+          {GUIDE_TEXT[phase.id] && (
+            <Link href={`/guides/${phase.id}`}
+              className="flex items-center justify-between gap-3 p-4 mb-5 rounded-xl text-sm font-semibold transition-colors hover:bg-[#E6FAF8]"
+              style={{ background: '#ffffff', border: '1px solid var(--teal-primary)', color: 'var(--teal-deep)' }}>
+              <span>{GUIDE_TEXT[phase.id]}</span>
+              <ArrowRight size={16} className="shrink-0" aria-hidden="true" />
+            </Link>
+          )}
           {tabContent[tab] ?? null}
         </div>
       </div>

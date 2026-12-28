@@ -1,7 +1,10 @@
 import Link from 'next/link';
 const links = [
   { href: '/', label: 'Mobility' },
+  { href: '/guides/spain', label: 'Spain step by step' },
+  { href: '/guides/portugal', label: 'Portugal step by step' },
   { href: '/visa-checker', label: 'Visa Checker' },
+  { href: '/rules', label: 'Official Rules' },
   { href: '/contact', label: 'Contact' },
 ];
 export default function Footer() {

@@ -16,6 +16,8 @@
   --card-bg: #FFFFFF;
   --page-bg: #F8F9FA;
   --border: #E5E7EB;
+  --teal-deep: #00756B;   /* readable teal for text and links */
+  --text-muted: #62627F;  /* readable secondary text */
 }
 
 * { box-sizing: border-box; }
@@ -41,3 +43,14 @@ h1,h2,h3,h4,h5,h6 {
 ::-webkit-scrollbar-track { background: #f1f1f1; border-radius: 3px; }
 ::-webkit-scrollbar-thumb { background: var(--teal-primary); border-radius: 3px; }
 *:focus-visible { outline: 2px solid var(--teal-primary); outline-offset: 2px; border-radius: 4px; }
+
+/* Step-by-step guides: line joining the numbered steps */
+.guide-step:not(:last-child)::before {
+  content: ''; position: absolute; left: 17px; top: 56px; bottom: -44px;
+  width: 2px; background: #B9E4DF;
+}
+@media (min-width: 640px) { .guide-step:not(:last-child)::before { left: 19px; } }
+.rule-text > summary { list-style: none; }
+.rule-text > summary::-webkit-details-marker { display: none; }
+.rule-text .chevron { transition: transform 0.2s ease; }
+.rule-text[open] .chevron { transform: rotate(180deg); }

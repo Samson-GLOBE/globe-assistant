@@ -26,7 +26,7 @@
       ]
     },
     "transport": {
-      "description": "Madrid has one of Europe's best public transport networks covering metro, bus, and commuter rail. To use it you need a Tarjeta de Transporte Público (TTP) — a rechargeable card issued by CRTM. Book your card appointment in advance at www.crtm.es before arriving. Monthly recharge: €10/month for under-25s (Abono Joven) or €49/month for ages 26 and older (full Madrid Community area). One-time card issuance fee: €4. Required documents: valid passport + €4 in cash.",
+      "description": "Madrid has one of Europe's best public transport networks covering metro, bus, and commuter rail. To use it you need a Tarjeta de Transporte Público (TTP) — a rechargeable card issued by CRTM. Book your card appointment at www.crtm.es for a date after your empadronamiento. Monthly recharge: €10 for ages 15–25 (Abono Joven, all zones). From age 26 the price depends on the zone: €32.70 for zone A, €43.20 up to zone B2 (Móstoles) and €49.20 for zones B3 to C2. One-time card issuance fee: €4. Required documents: valid passport and, since summer 2026, an empadronamiento certificate issued in the last three months.",
       "options": [
         "By Train — Móstoles–El Soto station · C-5 Renfe Cercanías (Commuter Rail)",
         "By Metro — Universidad Rey Juan Carlos station · Line L-12",
@@ -35,9 +35,9 @@
       "platforms": [],
       "tips": [
         "Book your TTP card appointment in advance at crtm.es — walk-ins are not always available.",
-        "Under 25? Abono Joven costs €10/month for unlimited Metro, Bus & Cercanías across Madrid.",
-        "Age 26 or older? Standard Abono Transporte covers the full Madrid Community for €49/month.",
-        "Bring your passport and €4 cash to your appointment for the card issuance fee.",
+        "Aged 25 or under? Abono Joven costs €10/month for unlimited Metro, Bus & Cercanías across Madrid.",
+        "Age 26 or older? The 30-day Abono Transporte costs €43.20 up to zone B2 (Móstoles) or €49.20 for zones B3 to C2.",
+        "Bring your passport, your empadronamiento certificate and €4 for the card issuance fee.",
         "Download the METRO MADRID and CERCANÍAS apps for real-time maps and timetables.",
         "Taxi apps: Cabify and FREE NOW are safer than flagging street taxis."
       ]

@@ -1,6 +1,7 @@
 'use client';
 import { useEffect } from 'react';
-import { X, CheckCircle, XCircle, ExternalLink, FileText, Info, Clock } from 'lucide-react';
+import Link from 'next/link';
+import { X, CheckCircle, XCircle, ExternalLink, FileText, Info, Clock, ArrowRight } from 'lucide-react';
 import type { VisaCountryRequirement } from '@/types';
 
 interface Props {
@@ -28,6 +29,9 @@ function FlagImg({ countryCode, size = 40 }: { countryCode: string; size?: numbe
 export default function VisaModal({ countryCode, countryName, university, passportCountry, data, onClose }: Props) {
   const req = data.required;
   const eea = data.visaFreeEEA;
+
+  // Extra guidance for non-EU students, who need residence paperwork in Spain and Portugal
+  const guide = eea ? null : countryCode === 'ES' ? 'spain' : countryCode === 'PT' ? 'portugal' : null;
 
   useEffect(() => {
     document.body.style.overflow = 'hidden';
@@ -96,6 +100,22 @@ export default function VisaModal({ countryCode, countryName, university, passpo
 
         {/* Scrollable content */}
         <div className="flex-1 overflow-y-auto p-5 space-y-4" style={{ background: '#f8f9fa' }}>
+
+          {/* Deadline that is easy to miss */}
+          {guide === 'portugal' && (
+            <div className="p-4 rounded-xl text-sm" style={{ background: '#FFF7ED', border: '1px solid #FED7AA', color: '#7C2D12' }}>
+              <strong>Deadline:</strong> notify AIMA at least 30 days before your mobility starts. AIMA also asks for proof of enough money to live on.
+            </div>
+          )}
+
+          {guide && (
+            <Link href={`/guides/${guide}`}
+              className="flex items-center justify-between gap-3 p-4 rounded-xl text-sm font-semibold transition-colors hover:bg-[#E6FAF8]"
+              style={{ background: '#ffffff', border: '1px solid var(--teal-primary)', color: 'var(--teal-deep)' }}>
+              <span>{guide === 'spain' ? 'Follow the Spain guide, step by step' : 'Follow the Portugal guide, step by step'}</span>
+              <ArrowRight size={16} className="shrink-0" aria-hidden="true" />
+            </Link>
+          )}
 
           {/* Duration + Processing grid */}
           <div className="grid grid-cols-2 gap-3">

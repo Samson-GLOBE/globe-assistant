@@ -1,0 +1,424 @@
+[
+  {
+    "id": "spain",
+    "country": "Spain",
+    "countryCode": "ES",
+    "checked": "28 December 2026",
+    "title": "Spain: from visa to transport card",
+    "intro": "Six steps for non-EU students, in the order that causes the fewest problems. EU, EEA and Swiss students skip steps 1, 2, 4 and 5 and register as EU residents instead (see the Visa Checker).",
+    "steps": [
+      {
+        "id": "visa",
+        "title": "Get your long-stay student visa",
+        "when": "Start 3–4 months before you travel",
+        "summary": "Apply at the Spanish consulate for the place where you live. You must apply at least two months before your course starts. Expect to hand in your passport while the visa is processed.",
+        "bring": [
+          "Visa application form",
+          "Passport valid for at least one more year",
+          "Admission letter from URJC, in Spanish",
+          "Proof of money for your stay (your scholarship letter counts)",
+          "Health insurance valid for your whole stay",
+          "For stays over six months: criminal record certificate",
+          "Medical certificate"
+        ],
+        "how": [
+          "Ask your consulate whether it accepts the GLOBE insurance before you apply."
+        ],
+        "warning": "Check your insurance before your appointment. Spanish law asks for cover similar to the public health system, from an insurer authorised in Spain, for your whole stay. You must keep meeting the visa conditions after you arrive, so do not cancel the policy once the visa is granted.",
+        "tips": [
+          "Allow at least 6–10 weeks to gather the documents, then another 4–8 weeks for the visa. Appointments can be hard to get, so start early.",
+          "Ask for a visa longer than 180 days if you can. It needs extra documents, but it lets you get a TIE and apply for the UK visa from Spain.",
+          "Many consulates use a company called BLS to process applications. It can be difficult to work with and slow to reply.",
+          "Many students had problems using the GLOBE health insurance for the visa. It is quite easy to buy a separate expat policy in Spain instead."
+        ],
+        "links": [
+          {
+            "label": "Spanish Ministry of Foreign Affairs: visas",
+            "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-de-visados.aspx",
+            "official": true
+          }
+        ],
+        "rules": [
+          "visa-requirements",
+          "visa-deadlines",
+          "keeping-status"
+        ]
+      },
+      {
+        "id": "nie",
+        "title": "Find your NIE number",
+        "when": "When you receive your visa",
+        "summary": "The NIE is your personal ID number as a foreigner in Spain. It is permanent and usually printed on your visa. You need it for the TIE and many other services.",
+        "bring": [],
+        "how": [
+          "Look for it on the visa sticker in your passport before you travel, and save a photo of it."
+        ],
+        "tips": [],
+        "links": [
+          {
+            "label": "What the NIE is (Spanish Consulate in London)",
+            "url": "https://www.exteriores.gob.es/Consulados/londres/en/ServiciosConsulares/Paginas/Consular/NIE.aspx",
+            "official": true
+          }
+        ],
+        "rules": []
+      },
+      {
+        "id": "padron",
+        "title": "Register your address (empadronamiento)",
+        "when": "In your first week, once you have a rental contract",
+        "summary": "Everyone living in Spain must register at the town hall where they live. Do this early, because you now need the certificate for your transport card and some police officers ask for it for the TIE.",
+        "bring": [
+          "Completed registration form (hoja padronal)",
+          "Passport, original and copy",
+          "Rental contract showing the property’s cadastral reference (referencia catastral)",
+          "Copy of your landlord’s ID"
+        ],
+        "how": [
+          "Before you sign a rental contract, ask the landlord whether you can register at the address.",
+          "Living in Móstoles: go to the City Hall, Plaza de España 1, 28934 Móstoles.",
+          "Living in Madrid city: book an appointment first through madrid.es (search for “padrón”).",
+          "Ask for a “volante de empadronamiento”. This is the paper other offices will want to see."
+        ],
+        "tips": [
+          "In Móstoles we did not need an appointment, but go early in the day."
+        ],
+        "links": [
+          {
+            "label": "Móstoles registration form (hoja padronal)",
+            "url": "https://www.mostoles.es/SEDE_ELECTRONICA/es/sede/catalogo-modelos-normalizados-solicitud/grupo-p-d-poblacion-demarcacion-territorial/hoja-padronal",
+            "official": true
+          },
+          {
+            "label": "Madrid City Council",
+            "url": "https://www.madrid.es",
+            "official": true
+          }
+        ],
+        "rules": [
+          "padron"
+        ]
+      },
+      {
+        "id": "tie-fingerprints",
+        "title": "Apply for your TIE card (fingerprints)",
+        "when": "Within one month of entering Spain",
+        "summary": "The TIE is your physical residence card. You need it if your visa or permission is for more than six months. You apply in person at a National Police station and give your fingerprints.",
+        "bring": [
+          "Form EX-17, completed",
+          "Passport and a photocopy",
+          "Your NIE number",
+          "Passport-size photo",
+          "Proof of entry to Spain (passport stamp or plane ticket)",
+          "Tax form 790, code 012, with proof that you paid it",
+          "Empadronamiento certificate",
+          "Admission letter (recommended)"
+        ],
+        "how": [
+          "Open the police appointment site and choose the province of Madrid.",
+          "Choose “Cualquier oficina” (any office) to see every free slot.",
+          "Choose “POLICÍA – TOMA DE HUELLAS” (fingerprints).",
+          "Keep the paper they give you, the “resguardo de solicitud”. You need it to collect the card."
+        ],
+        "tips": [
+          "Free slots appear at random times and at different stations. Keep checking, and take any station that has one.",
+          "Requirements vary between officers. Some students were refused without the empadronamiento and others were accepted. If you cannot register your address, ask GLOBE for an explanatory letter."
+        ],
+        "links": [
+          {
+            "label": "Book a police appointment",
+            "url": "https://icp.administracionelectronica.gob.es/icpplustiem/",
+            "official": true
+          },
+          {
+            "label": "Student TIE: National Police",
+            "url": "https://sede.policia.gob.es/portalCiudadano/_en/tramites_extranjeria_tramite_tarjetaestudiantesextranjeros_inicial_renovacion.php",
+            "official": true
+          },
+          {
+            "label": "Form EX-17",
+            "url": "https://www.inclusion.gob.es/documents/d/migraciones/ex17-formulario-solicitud-tarjeta-de-identidad-de-extranjero",
+            "official": true
+          },
+          {
+            "label": "Pay tax form 790 (code 012)",
+            "url": "https://sede.policia.gob.es/Tasa790_012/",
+            "official": true
+          },
+          {
+            "label": "Which fee to choose",
+            "url": "https://sede.policia.gob.es/portalCiudadano/_en/tramites_extranjeria_tasas.php",
+            "official": true,
+            "note": "Pick the option for a TIE documenting the first grant of temporary residence or stay."
+          }
+        ],
+        "rules": [
+          "tie",
+          "visa-deadlines"
+        ]
+      },
+      {
+        "id": "tie-collect",
+        "title": "Collect your TIE card",
+        "when": "About 2–4 weeks after your fingerprints",
+        "summary": "Book a second appointment at the same police station to pick up the card. It is valid for the same period as your visa or permission.",
+        "bring": [
+          "Resguardo de solicitud from the first appointment",
+          "Passport"
+        ],
+        "how": [
+          "On the same appointment site, choose the station where you gave your fingerprints.",
+          "Choose “POLICÍA – RECOGIDA DE TIE”.",
+          "The site shows the last batch (“último lote”) that arrived at that station. Compare it with the “lote” number on your resguardo. If your number is not higher, your card should be there."
+        ],
+        "tips": [],
+        "links": [
+          {
+            "label": "Book a police appointment",
+            "url": "https://icp.administracionelectronica.gob.es/icpplustiem/",
+            "official": true
+          },
+          {
+            "label": "TIE batch checker (form24.es)",
+            "url": "https://form24.es/en/lote/tie-status",
+            "official": false,
+            "note": "Private website. Enter only the batch number, never your personal details."
+          }
+        ],
+        "rules": [
+          "tie"
+        ]
+      },
+      {
+        "id": "transport-card",
+        "title": "Get your Madrid transport card",
+        "when": "After your empadronamiento",
+        "summary": "Monthly passes are loaded on a personal card (TTP Personal). Since summer 2026 you must prove that you live in the region, so a passport alone is no longer enough.",
+        "bring": [
+          "Passport, NIE or residence card",
+          "Empadronamiento certificate issued in the last three months",
+          "€4 for the card"
+        ],
+        "how": [
+          "Book an appointment online or call 012.",
+          "The office takes your photo and gives you the card the same day.",
+          "Aged 26 or over and only taking the C-5 train to campus? The €20 Cercanías pass is cheaper than a regional pass."
+        ],
+        "fares": [
+          {
+            "name": "Abono Joven, all zones",
+            "who": "Ages 15 to 25",
+            "price": "€10 / 30 days"
+          },
+          {
+            "name": "30-day pass, zone A (central Madrid)",
+            "who": "Ages 26 to 64",
+            "price": "€32.70"
+          },
+          {
+            "name": "30-day pass, zone B2 (includes Móstoles)",
+            "who": "Ages 26 to 64",
+            "price": "€43.20"
+          },
+          {
+            "name": "30-day pass, zones B3 to C2",
+            "who": "Ages 26 to 64",
+            "price": "€49.20"
+          },
+          {
+            "name": "Cercanías train pass (trains only)",
+            "who": "Everyone",
+            "price": "€20 / month"
+          },
+          {
+            "name": "Cercanías youth pass (trains only)",
+            "who": "Born 2001 to 2012",
+            "price": "€10 / month"
+          }
+        ],
+        "faresNote": "Prices for 2027. The Cercanías passes were due to end in 2026 but have been extended through 2027. They need a personalised Renfe&Tú card, not the Madrid transport card.",
+        "tips": [
+          "Metro stations with a card office can give you the card the same day. Ordering online means waiting for the post."
+        ],
+        "links": [
+          {
+            "label": "Personal transport card (CRTM)",
+            "url": "https://crtm.es/tarjeta-transporte-publico-personal",
+            "official": true
+          },
+          {
+            "label": "Book a card appointment",
+            "url": "https://webttp.comunidad.madrid/CRTM-ABONOS/cita.aspx",
+            "official": true
+          },
+          {
+            "label": "The new residence rule (BOCM, 31 July 2026)",
+            "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/07/31/BOCM-20260731-32.PDF",
+            "official": true
+          },
+          {
+            "label": "Cercanías passes (Renfe)",
+            "url": "https://www.renfe.com/es/en/promociones/abonos-renfe/abonos-bonificados",
+            "official": true
+          },
+          {
+            "label": "Metro tickets and fares",
+            "url": "https://www.metromadrid.es/en/viaja-en-metro/titulos-y-tarifas/tarifas",
+            "official": true
+          }
+        ],
+        "rules": [
+          "padron"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "portugal",
+    "country": "Portugal",
+    "countryCode": "PT",
+    "checked": "28 December 2026",
+    "title": "Portugal: your semester in Lisbon",
+    "intro": "Portugal’s immigration agency is called AIMA. If you already hold a valid Spanish residence card as a student, you normally notify AIMA instead of applying for a new visa.",
+    "steps": [
+      {
+        "id": "route",
+        "title": "Work out which route is yours",
+        "when": "As soon as your Lisbon dates are known",
+        "summary": "Your route depends on your passport and on whether your Spanish card is still valid.",
+        "bring": [],
+        "how": [
+          "Non-EU with a valid Spanish student residence card: follow steps 2 to 4 below (Article 91-A mobility).",
+          "Non-EU without a valid card, or with one that ends before your Lisbon studies do: ask a Portuguese consulate about a study visa before you travel.",
+          "EU, EEA or Swiss: no visa. If you stay more than three months, register at your town hall (Câmara Municipal). See the Visa Checker."
+        ],
+        "warning": "AIMA asks for a residence card that is valid for your whole study period in Portugal. Check the expiry date on your TIE now. If it is too short, ask GLOBE and AIMA what to do before you make plans.",
+        "tips": [],
+        "links": [
+          {
+            "label": "AIMA: student mobility (Article 91-A)",
+            "url": "https://aima.gov.pt/pt/estudar/mobilidade-de-estudantes-do-ensino-superior-art-91-o-a",
+            "official": true
+          },
+          {
+            "label": "Portuguese visa portal",
+            "url": "https://www.vistos.mne.gov.pt/en/",
+            "official": true
+          }
+        ],
+        "rules": []
+      },
+      {
+        "id": "documents",
+        "title": "Prepare your mobility documents",
+        "when": "About two months before Lisbon",
+        "summary": "Collect everything in one folder. Start with the criminal record certificate, because it must be properly certified.",
+        "bring": [
+          "Modelo 6 form (download it from the AIMA page, so you have the latest version)",
+          "Copy of your Spanish residence card, showing that you are a higher-education student",
+          "Copy of your passport, including all pages with stamps or visas",
+          "Letter of acceptance from ULisboa under your mobility programme",
+          "Criminal record certificate from your country, or from a country where you lived for more than one year",
+          "Proof of enough money to live on (your scholarship letter)",
+          "Proof of health insurance",
+          "Proof that you paid the fee"
+        ],
+        "how": [
+          "Pay the fee by bank transfer, using the account number printed on Modelo 6. AIMA’s student page gives the fee as €29.80. Its fee table also lists €39.70, so check the form before you pay."
+        ],
+        "tips": [],
+        "links": [
+          {
+            "label": "AIMA: documents and Modelo 6",
+            "url": "https://aima.gov.pt/pt/estudar/mobilidade-de-estudantes-do-ensino-superior-art-91-o-a",
+            "official": true
+          },
+          {
+            "label": "AIMA: how to certify foreign documents",
+            "url": "https://aima.gov.pt/pt/temas-transversais/reconhecimento-de-documentos",
+            "official": true
+          }
+        ],
+        "rules": []
+      },
+      {
+        "id": "send",
+        "title": "Email your notification to AIMA",
+        "when": "At least 30 days before your mobility starts",
+        "summary": "There is no online form for this step. You, or the university, send the documents by email to comunicacao.mobilidade.ue@aima.gov.pt.",
+        "bring": [],
+        "how": [
+          "Attach all the documents from step 2.",
+          "Write the date you expect to arrive in Portugal and the date you expect to leave.",
+          "Keep the sent email as proof that you met the deadline."
+        ],
+        "tips": [],
+        "links": [
+          {
+            "label": "Email AIMA’s mobility team",
+            "url": "mailto:comunicacao.mobilidade.ue@aima.gov.pt",
+            "official": true
+          },
+          {
+            "label": "AIMA: student mobility (Article 91-A)",
+            "url": "https://aima.gov.pt/pt/estudar/mobilidade-de-estudantes-do-ensino-superior-art-91-o-a",
+            "official": true
+          }
+        ],
+        "rules": []
+      },
+      {
+        "id": "declaration",
+        "title": "Keep your AIMA declaration",
+        "when": "When AIMA replies",
+        "summary": "AIMA sends you a declaration that lets you stay and study in Portugal for up to 360 days. Save it on your phone and print a copy to carry with your passport and TIE.",
+        "bring": [],
+        "how": [],
+        "tips": [],
+        "links": [
+          {
+            "label": "AIMA contact form",
+            "url": "https://contactenos.aima.gov.pt/contact-form",
+            "official": true,
+            "note": "Use this if you have no answer."
+          }
+        ],
+        "rules": []
+      }
+    ],
+    "platforms": {
+      "title": "AIMA’s online platforms: which one do you need?",
+      "intro": "AIMA now runs several websites. Most GLOBE students spending one semester in Lisbon need only the email route above.",
+      "items": [
+        {
+          "name": "Email notification",
+          "url": "https://aima.gov.pt/pt/estudar/mobilidade-de-estudantes-do-ensino-superior-art-91-o-a",
+          "use": "One semester in Lisbon with a valid Spanish student card.",
+          "globe": "yes",
+          "verdict": "Most GLOBE students"
+        },
+        {
+          "name": "services.aima.gov.pt",
+          "url": "https://services.aima.gov.pt/",
+          "use": "First residence permit after arriving on a Portuguese residence visa.",
+          "globe": "maybe",
+          "verdict": "Only with a Portuguese visa"
+        },
+        {
+          "name": "portal-renovacoes.aima.gov.pt",
+          "url": "https://portal-renovacoes.aima.gov.pt/",
+          "use": "Renewing a residence permit that Portugal gave you.",
+          "globe": "maybe",
+          "verdict": "Only with a Portuguese permit"
+        },
+        {
+          "name": "certidao.aima.gov.pt",
+          "url": "https://certidao.aima.gov.pt/",
+          "use": "New in December 2026. Certificate showing how long you have legally lived in Portugal, used for nationality applications. It is now online only and opens only from inside Portugal.",
+          "globe": "no",
+          "verdict": "Not needed for mobility"
+        }
+      ]
+    }
+  }
+]
