@@ -82,3 +82,68 @@ export interface VisaRequirementsData {
 }
 
 export type CountryCode = 'ES' | 'GB' | 'MX' | 'PT';
+
+// ── Step-by-step guides (data/guides.json) ──────────────────────────────────
+
+export interface GuideLink {
+  label: string;
+  url: string;
+  official: boolean;
+  note?: string;
+}
+
+export interface GuideFare {
+  name: string;
+  who: string;
+  price: string;
+}
+
+export interface GuideStep {
+  id: string;
+  title: string;
+  when: string;
+  summary: string;
+  bring: string[];
+  how: string[];
+  warning?: string;
+  fares?: GuideFare[];
+  faresNote?: string;
+  /** First-hand advice from students. Never mix with official requirements. */
+  tips: string[];
+  links: GuideLink[];
+  /** Ids from data/rules.json */
+  rules: string[];
+}
+
+export interface GuidePlatform {
+  name: string;
+  url: string;
+  use: string;
+  globe: 'yes' | 'maybe' | 'no';
+  verdict: string;
+}
+
+export interface Guide {
+  id: string;
+  country: string;
+  countryCode: string;
+  checked: string;
+  title: string;
+  intro: string;
+  steps: GuideStep[];
+  platforms?: { title: string; intro: string; items: GuidePlatform[] };
+}
+
+// ── Official rules (data/rules.json + live text from the BOE open-data API) ──
+
+export interface Rule {
+  id: string;
+  question: string;
+  law: string;
+  article: string;
+  boeId: string;
+  blockId: string;
+  /** Publication date (YYYYMMDD) of the version our plain-English summary was written from. */
+  reviewed: string;
+  summary: string[];
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "visa-requirements",
+    "question": "What do I need for a student visa?",
+    "law": "Royal Decree 1155/2024 (Immigration Regulation)",
+    "article": "Article 35",
+    "boeId": "BOE-A-2024-24099",
+    "blockId": "a3-7",
+    "reviewed": "20241120",
+    "summary": [
+      "A passport valid for at least one year.",
+      "Money for living costs: 100% of the IPREM (Spain’s official income index) for each month. Grants and scholarships count, and the amount can be lower if your housing is already paid.",
+      "Health insurance from an insurer authorised in Spain, with cover similar to the public system, for your whole stay.",
+      "A medical certificate. If you stay more than six months, also a clean criminal record for the last five years."
+    ]
+  },
+  {
+    "id": "visa-deadlines",
+    "question": "When must I apply, and when do I need a TIE?",
+    "law": "Royal Decree 1155/2024 (Immigration Regulation)",
+    "article": "Article 54",
+    "boeId": "BOE-A-2024-24099",
+    "blockId": "a5-6",
+    "reviewed": "20241120",
+    "summary": [
+      "Apply for the visa at least two months before your studies start.",
+      "If enrolment leaves you less time than that, you must explain why.",
+      "If your permission is for more than six months, you must request the TIE in person at a police station within one month."
+    ]
+  },
+  {
+    "id": "keeping-status",
+    "question": "How long does my permission last, and can I extend it?",
+    "law": "Royal Decree 1155/2024 (Immigration Regulation)",
+    "article": "Article 55",
+    "boeId": "BOE-A-2024-24099",
+    "blockId": "a5-7",
+    "reviewed": "20241120",
+    "summary": [
+      "For higher education, it lasts for the official length of your studies, plus 15 days.",
+      "You must keep meeting the conditions the whole time, including insurance and money.",
+      "Ask for an extension online during the two months before it expires."
+    ]
+  },
+  {
+    "id": "work",
+    "question": "Can I work while I study?",
+    "law": "Royal Decree 1155/2024 (Immigration Regulation)",
+    "article": "Article 57",
+    "boeId": "BOE-A-2024-24099",
+    "blockId": "a5-9",
+    "reviewed": "20241120",
+    "summary": [
+      "Permission for higher-education studies includes the right to work, with no extra application, if the job is compatible with your studies.",
+      "The general limit is 30 hours a week. Going over it can end your permission.",
+      "Internships that are part of your degree do not need a separate permit."
+    ]
+  },
+  {
+    "id": "tie",
+    "question": "What are the rules for the TIE card?",
+    "law": "Royal Decree 1155/2024 (Immigration Regulation)",
+    "article": "Article 209",
+    "boeId": "BOE-A-2024-24099",
+    "blockId": "a2-21",
+    "reviewed": "20241120",
+    "summary": [
+      "If your visa or permission is for more than six months, you have both the right and the duty to get a TIE.",
+      "Request it in person within one month of entering Spain, or of your permission starting.",
+      "The card is valid for exactly as long as the permission behind it."
+    ]
+  },
+  {
+    "id": "padron",
+    "question": "Do I have to register my address?",
+    "law": "Law 7/1985 (Local Government)",
+    "article": "Article 15",
+    "boeId": "BOE-A-1985-5392",
+    "blockId": "a15",
+    "reviewed": "19960112",
+    "summary": [
+      "Yes. Everyone living in Spain must register in the municipality where they usually live.",
+      "If you live in more than one place, register only where you spend most of the year."
+    ]
+  }
+]
